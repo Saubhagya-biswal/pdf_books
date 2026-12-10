@@ -1,0 +1,125 @@
+Seed: 23360
+Koi picture kharab hai? Sirf usko dobara banao (baaki sab cache se free):
+  python main.py --seed 23360 --redo "alpha_A,coloring_3"
+  (guide_3 dobara banao to coloring_3 bhi apne aap naya banega)
+
+Page   1  cover                                     cover
+Page   2  Welcome, Little Explorer!                 alpha_N
+Page   3  A is for Anteater                         alpha_A
+Page   4  B is for Butterfly                        alpha_B
+Page   5  C is for Chameleon                        alpha_C
+Page   6  D is for Dart Frog                        alpha_D
+Page   7  E is for Elephant                         alpha_E
+Page   8  F is for Fruit Bat                        alpha_F
+Page   9  G is for Gorilla                          alpha_G
+Page  10  H is for Hornbill                         alpha_H
+Page  11  I is for Iguana                           alpha_I
+Page  12  J is for Jaguar                           alpha_J
+Page  13  K is for Kingfisher                       alpha_K
+Page  14  L is for Leopard                          alpha_L
+Page  15  M is for Monkey                           alpha_M
+Page  16  N is for Night Monkey                     alpha_N
+Page  17  O is for Orangutan                        alpha_O
+Page  18  P is for Parrot                           alpha_P
+Page  19  Q is for Quetzal                          alpha_Q
+Page  20  R is for Rhinoceros                       alpha_R
+Page  21  S is for Sloth                            alpha_S
+Page  22  T is for Tiger                            alpha_T
+Page  23  U is for Uakari                           alpha_U
+Page  24  V is for Vine Snake                       alpha_V
+Page  25  W is for Woodpecker                       alpha_W
+Page  26  X is for Xenops                           alpha_X
+Page  27  Y is for Yellow Anaconda                  alpha_Y
+Page  28  Z is for Zebra Duiker                     alpha_Z
+Page  29  Count the Hornbills                       alpha_H
+Page  30  Count the Orangutans                      alpha_O
+Page  31  Count the Vine Snakes                     alpha_V
+Page  32  Count the Chameleons                      alpha_C
+Page  33  Count the Jaguars                         alpha_J
+Page  34  Count the Quetzals                        alpha_Q
+Page  35  Count the Xenops                          alpha_X
+Page  36  Count the Elephants                       alpha_E
+Page  37  Count the Leopards                        alpha_L
+Page  38  Count the Sloths                          alpha_S
+Page  39  Count the Zebra Duikers                   alpha_Z
+Page  40  Count the Gorillas                        alpha_G
+Page  41  Count the Night Monkeys                   alpha_N
+Page  42  Count the Uakaris                         alpha_U
+Page  43  Count the Butterflys                      alpha_B
+Page  44  Count the Iguanas                         alpha_I
+Page  45  Count the Parrots                         alpha_P
+Page  46  Match the Twins #1                        alpha_Y, alpha_T, alpha_K, alpha_F
+Page  47  Match the Twins #2                        alpha_P, alpha_N, alpha_K, alpha_O
+Page  48  Match the Twins #3                        alpha_M, alpha_A, alpha_S, alpha_E
+Page  49  Match the Twins #4                        alpha_A, alpha_Y, alpha_V, alpha_M
+Page  50  Match the Twins #5                        alpha_A, alpha_E, alpha_D, alpha_Q
+Page  51  Match the Twins #6                        alpha_P, alpha_E, alpha_G, alpha_U
+Page  52  Match the Twins #7                        alpha_V, alpha_N, alpha_Q, alpha_G
+Page  53  Match the Twins #8                        alpha_U, alpha_C, alpha_B, alpha_I
+Page  54  Match the Twins #9                        alpha_Q, alpha_T, alpha_Z, alpha_M
+Page  55  Find My Shadow #1                         alpha_O, alpha_A, alpha_P, alpha_L
+Page  56  Find My Shadow #2                         alpha_E, alpha_G, alpha_R, alpha_T
+Page  57  Find My Shadow #3                         alpha_X, alpha_I, alpha_R, alpha_F
+Page  58  Find My Shadow #4                         alpha_D, alpha_L, alpha_U, alpha_Y
+Page  59  Find My Shadow #5                         alpha_G, alpha_C, alpha_J, alpha_Y
+Page  60  Find My Shadow #6                         alpha_Y, alpha_C, alpha_Z, alpha_N
+Page  61  Find My Shadow #7                         alpha_A, alpha_T, alpha_D, alpha_F
+Page  62  Find My Shadow #8                         alpha_E, alpha_T, alpha_G, alpha_Y
+Page  63  What Comes Next? #1                       alpha_D, alpha_T, alpha_B, alpha_H, alpha_J, alpha_Y, alpha_K, alpha_U, alpha_M, alpha_Q, alpha_E
+Page  64  What Comes Next? #2                       alpha_P, alpha_M, alpha_G, alpha_K, alpha_O, alpha_C, alpha_U, alpha_I, alpha_F, alpha_W
+Page  65  What Comes Next? #3                       alpha_B, alpha_H, alpha_Y, alpha_R, alpha_S, alpha_E, alpha_F, alpha_N, alpha_C, alpha_G, alpha_J
+Page  66  What Comes Next? #4                       alpha_F, alpha_X, alpha_P, alpha_D, alpha_R, alpha_B, alpha_C, alpha_G, alpha_Y, alpha_S, alpha_J
+Page  67  What Comes Next? #5                       alpha_S, alpha_A, alpha_F, alpha_Y, alpha_I, alpha_N, alpha_G, alpha_J, alpha_C, alpha_L, alpha_U
+Page  68  What Comes Next? #6                       alpha_D, alpha_K, alpha_Z, alpha_N, alpha_T, alpha_H, alpha_P, alpha_X, alpha_U, alpha_C, alpha_R
+Page  69  What Comes Next? #7                       alpha_D, alpha_H, alpha_M, alpha_J, alpha_N, alpha_L, alpha_E, alpha_I, alpha_G
+Page  70  What Comes Next? #8                       alpha_Y, alpha_A, alpha_M, alpha_F, alpha_R, alpha_V, alpha_P, alpha_W, alpha_E, alpha_N, alpha_T
+Page  71  Spot the Odd One #1                       alpha_B, alpha_Y, alpha_R, alpha_F, alpha_T, alpha_S
+Page  72  Spot the Odd One #2                       alpha_K, alpha_R, alpha_N, alpha_A, alpha_H, alpha_L
+Page  73  Spot the Odd One #3                       alpha_O, alpha_K, alpha_R, alpha_Q, alpha_W, alpha_F
+Page  74  Spot the Odd One #4                       alpha_M, alpha_Z, alpha_Y, alpha_T, alpha_Q, alpha_W
+Page  75  Spot the Odd One #5                       alpha_O, alpha_A, alpha_S, alpha_R, alpha_F, alpha_X
+Page  76  Spot the Odd One #6                       alpha_M, alpha_T, alpha_A, alpha_X, alpha_S, alpha_J
+Page  77  Spot the Odd One #7                       alpha_K, alpha_O, alpha_Z, alpha_B, alpha_U, alpha_J
+Page  78  Spot the Odd One #8                       alpha_A, alpha_P, alpha_O, alpha_S, alpha_I, alpha_E
+Page  79  Maze Adventure #1                         alpha_C, alpha_N
+Page  80  Maze Adventure #2                         alpha_I, alpha_B
+Page  81  Maze Adventure #3                         alpha_C, alpha_E
+Page  82  Maze Adventure #4                         alpha_B, alpha_Q
+Page  83  Maze Adventure #5                         alpha_J, alpha_E
+Page  84  Maze Adventure #6                         alpha_L, alpha_Y
+Page  85  Maze Adventure #7                         alpha_S, alpha_L
+Page  86  Maze Adventure #8                         alpha_Q, alpha_N
+Page  87  Maze Adventure #9                         alpha_E, alpha_O
+Page  88  Maze Adventure #10                        alpha_L, alpha_Y
+Page  89  Pencil Paths #1                           alpha_F, alpha_J, alpha_Q, alpha_H
+Page  90  Pencil Paths #2                           alpha_Q, alpha_J, alpha_T, alpha_O
+Page  91  Pencil Paths #3                           alpha_U, alpha_B, alpha_Y, alpha_T
+Page  92  Pencil Paths #4                           alpha_R, alpha_N, alpha_V, alpha_H
+Page  93  Pencil Paths #5                           alpha_Z, alpha_E, alpha_Y, alpha_B
+Page  94  Pencil Paths #6                           alpha_V, alpha_L, alpha_I, alpha_G
+Page  95  Pencil Paths #7                           alpha_O, alpha_H, alpha_C, alpha_Q
+Page  96  Pencil Paths #8                           alpha_S, alpha_C, alpha_M, alpha_Y
+Page  97  Pencil Paths #9                           alpha_D, alpha_V, alpha_O, alpha_J
+Page  98  Color Guide: Santa Hat Sloth              guide_0
+Page  99  Now Color Me!                             coloring_0
+Page 100  Color Guide: Jingle Bell Toucan           guide_1
+Page 101  Now Color Me!                             coloring_1
+Page 102  Color Guide: Caroling Parrot              guide_2
+Page 103  Now Color Me!                             coloring_2
+Page 104  Color Guide: Dancing Chimpanzee           guide_3
+Page 105  Now Color Me!                             coloring_3
+Page 106  Color Guide: Decorating Jaguar            guide_4
+Page 107  Now Color Me!                             coloring_4
+Page 108  Color Guide: Wrapped Gift Monkey          guide_5
+Page 109  Now Color Me!                             coloring_5
+Page 110  Color Guide: Snowy Tree Frog              guide_6
+Page 111  Now Color Me!                             coloring_6
+Page 112  Color Guide: Festive Gorilla              guide_7
+Page 113  Now Color Me!                             coloring_7
+Page 114  Color Guide: Sleigh Ride Lemur            guide_8
+Page 115  Now Color Me!                             coloring_8
+Page 116  Color Guide: Star Topper Macaw            guide_9
+Page 117  Now Color Me!                             coloring_9
+Page 118  Color Guide: Cookie Eating Sloth          guide_10
+Page 119  Now Color Me!                             coloring_10
+Page 120  Super Star Award                          alpha_Y

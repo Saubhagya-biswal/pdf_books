@@ -1,0 +1,15 @@
+{
+  "title": "Jungle Christmas Coloring Fun",
+  "design": "festive_christmas",
+  "art_style": "cinematic_pixar",
+  "seed": 23360,
+  "pages": 120,
+  "theme": "Christmas with Jungle Animals",
+  "files": {
+    "pdf": "D:\\my_automation_projects\\kidsbook_studio\\outputs\\jungle_christmas_coloring_fun_festive_christmas_23360\\Jungle_Christmas_Coloring_Fun_120_Pages.pdf",
+    "sample": "D:\\my_automation_projects\\kidsbook_studio\\outputs\\jungle_christmas_coloring_fun_festive_christmas_23360\\Free_Sample.pdf",
+    "listing_1": "D:\\my_automation_projects\\kidsbook_studio\\outputs\\jungle_christmas_coloring_fun_festive_christmas_23360\\listing_1_main.png",
+    "listing_2": "D:\\my_automation_projects\\kidsbook_studio\\outputs\\jungle_christmas_coloring_fun_festive_christmas_23360\\listing_2_inside.png",
+    "video": "D:\\my_automation_projects\\kidsbook_studio\\outputs\\jungle_christmas_coloring_fun_festive_christmas_23360\\promo_video.mp4"
+  }
+}
